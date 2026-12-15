@@ -58,8 +58,8 @@ string/link to the resume so I can tell from a print out which version someone
 lis looking at.  Since I've always used a source control repository for the HTML
 version it's possible to compare revisions back to 2001, which get pretty silly.
 
-.. _Makefile: https://bitbucket.org/Ry4an/resume/src/default/Makefile
-.. _Mercurial repository: https://bitbucket.org/Ry4an/resume/
+.. _Makefile: https://hglab.io/ry4an/resume/src/Makefile
+.. _Mercurial repository: https://hglab.io/ry4an/resume
 
 I'm also proud to say that the URL for my resume hasn't changed since 1996, so
 any printed version ever includes a link to the most current one.  Here are
@@ -69,6 +69,6 @@ text version is the one from which the others are created.
 .. _text: https://ry4an.org/resume/resume.txt
 .. _HTML: https://ry4an.org/resume/resume.html
 .. _PDF: https://ry4an.org/resume/resume.pdf
-.. _repository: https://bitbucket.org/Ry4an/resume/
+.. _repository: https://hglab.io/ry4an/resume
 
 .. tags: ideas-built,software
