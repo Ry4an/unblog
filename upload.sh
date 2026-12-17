@@ -7,4 +7,4 @@ if grep -rq localhost:1313 public ; then
     exit 1
 fi
 
-aws s3 sync --delete "$@" public s3://ry4an.org-origin/unblog
+aws s3 sync --delete --size-only "$@" public s3://ry4an.org-origin/unblog
