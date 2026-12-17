@@ -1,5 +1,7 @@
 +++
 title="410 Gone"
+[sitemap]
+  disable = true
 +++
 
 The page you're trying to reach

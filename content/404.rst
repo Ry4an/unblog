@@ -1,5 +1,7 @@
 +++
 title="404"
+[sitemap]
+  disable = true
 +++
 
 The page that you've requested doesn't exist or wasn't found.
